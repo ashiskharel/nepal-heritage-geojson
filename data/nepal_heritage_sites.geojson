@@ -1,0 +1,231 @@
+{
+  "type": "FeatureCollection",
+  "name": "nepal_heritage_sites",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "patan-durbar-square",
+      "geometry": { "type": "Point", "coordinates": [85.3250, 27.6727] },
+      "properties": {
+        "name": "Patan Durbar Square & Golden Temple",
+        "country": "Nepal",
+        "region": "Kathmandu Valley",
+        "era": "Licchavi & Malla (3rd-18th c.)",
+        "unesco_listed": true,
+        "category": "palace_square",
+        "entry_fee_usd": 10.0,
+        "summary": "Masterpiece of Newar metalwork, courtyards, and stone shikhara architecture in historic Lalitpur."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bhaktapur-durbar-taumadhi",
+      "geometry": { "type": "Point", "coordinates": [85.4280, 27.6710] },
+      "properties": {
+        "name": "Bhaktapur Durbar Square & Pottery Square",
+        "country": "Nepal",
+        "region": "Kathmandu Valley",
+        "era": "Malla Dynasty (12th-18th c.)",
+        "unesco_listed": true,
+        "category": "palace_square",
+        "entry_fee_usd": 15.0,
+        "summary": "Preserved pedestrian medieval brick city famous for Nyatapola Pagoda, 55-Window Palace, and Prajapati potters."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kirtipur-historic-town",
+      "geometry": { "type": "Point", "coordinates": [85.2775, 27.6788] },
+      "properties": {
+        "name": "Kirtipur Historic Hilltop Citadel",
+        "country": "Nepal",
+        "region": "Kathmandu Valley",
+        "era": "12th c. Fortified Newar Town",
+        "unesco_listed": false,
+        "category": "historic_town",
+        "entry_fee_usd": 0.0,
+        "summary": "Ancient hilltop Newar settlement with sweeping valley views, brick alleys, and Bagh Bhairab Temple."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bungamati-khokana",
+      "geometry": { "type": "Point", "coordinates": [85.3025, 27.6285] },
+      "properties": {
+        "name": "Bungamati & Khokana Living Heritage Villages",
+        "country": "Nepal",
+        "region": "Kathmandu Valley",
+        "era": "6th c. Licchavi Origins",
+        "unesco_listed": false,
+        "category": "historic_town",
+        "entry_fee_usd": 5.0,
+        "summary": "Twin rural Newar settlements famous for master woodcarvers, Rato Machhindranath, and traditional mustard-oil mills."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "changu-narayan-sankhu",
+      "geometry": { "type": "Point", "coordinates": [85.4278, 27.7160] },
+      "properties": {
+        "name": "Changu Narayan & Sankhu Ancient Trade Town",
+        "country": "Nepal",
+        "region": "Kathmandu Valley",
+        "era": "5th c. Licchavi Inscription (464 CE)",
+        "unesco_listed": true,
+        "category": "temple_shrine",
+        "entry_fee_usd": 4.0,
+        "summary": "Oldest documented temple in Nepal paired with Sankhu, ancient Newar gateway on the Kathmandu-Lhasa trade route."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "panauti-medieval-town",
+      "geometry": { "type": "Point", "coordinates": [85.5150, 27.5847] },
+      "properties": {
+        "name": "Panauti Medieval Confluence & Indreshwar",
+        "country": "Nepal",
+        "region": "Kavre / Valley Rim",
+        "era": "13th c. (1294 CE)",
+        "unesco_listed": false,
+        "category": "historic_town",
+        "entry_fee_usd": 3.0,
+        "summary": "Sacred river-confluence town preserving Nepal's oldest standing pagoda temple and thriving women-led community homestays."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nuwakot-durbar",
+      "geometry": { "type": "Point", "coordinates": [85.1645, 27.9136] },
+      "properties": {
+        "name": "Nuwakot Sat-Talle Durbar Fortress",
+        "country": "Nepal",
+        "region": "Bagmati / Nuwakot",
+        "era": "1762 CE Shah Unification Era",
+        "unesco_listed": false,
+        "category": "palace_square",
+        "entry_fee_usd": 3.0,
+        "summary": "Seven-story brick palace overlooking the Trishuli trade corridor toward Tibet."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bandipur-gorkha-corridor",
+      "geometry": { "type": "Point", "coordinates": [84.4066, 27.9390] },
+      "properties": {
+        "name": "Bandipur Old Bazaar & Gorkha Durbar",
+        "country": "Nepal",
+        "region": "Gandaki Hills",
+        "era": "18th c. Newar Trade & Shah Seat",
+        "unesco_listed": false,
+        "category": "historic_town",
+        "entry_fee_usd": 0.0,
+        "summary": "Car-free cobblestone Newar hilltop bazaar overlooking the Annapurna-Manaslu massif, linked with Gorkha Palace."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lumbini-maya-devi",
+      "geometry": { "type": "Point", "coordinates": [83.2757, 27.4698] },
+      "properties": {
+        "name": "Lumbini Maya Devi Sacred Garden",
+        "country": "Nepal",
+        "region": "Lumbini Province",
+        "era": "6th c. BCE & Ashokan Pillar (249 BCE)",
+        "unesco_listed": true,
+        "category": "pilgrimage",
+        "entry_fee_usd": 7.0,
+        "summary": "UNESCO birthplace of Siddhartha Gautama Buddha, anchoring the Nepal-India Buddhist pilgrimage corridor."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "muktinath-kagbeni",
+      "geometry": { "type": "Point", "coordinates": [83.7836, 28.8369] },
+      "properties": {
+        "name": "Kagbeni Medieval Citadel & Muktinath",
+        "country": "Nepal",
+        "region": "Mustang / Trans-Himalayan",
+        "era": "15th c. Lo Kingdom Trade Route",
+        "unesco_listed": false,
+        "category": "trade_route",
+        "entry_fee_usd": 0.0,
+        "summary": "Mudbrick fortress village on the Kali Gandaki salt route leading to sacred Muktinath (3,800m)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kushinagar-parinirvana",
+      "geometry": { "type": "Point", "coordinates": [83.8906, 26.7405] },
+      "properties": {
+        "name": "Kushinagar Mahaparinirvana Stupa",
+        "country": "India",
+        "region": "Uttar Pradesh (India)",
+        "era": "5th c. BCE - Gupta Era",
+        "unesco_listed": false,
+        "category": "pilgrimage",
+        "entry_fee_usd": 4.0,
+        "summary": "Sacred Parinirvana site across the Sunauli/Belahiya overland border from Lumbini, Nepal."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sarnath-varanasi",
+      "geometry": { "type": "Point", "coordinates": [83.0228, 25.3811] },
+      "properties": {
+        "name": "Sarnath Deer Park & Varanasi Kashi Ghats",
+        "country": "India",
+        "region": "Uttar Pradesh (India)",
+        "era": "3rd c. BCE Mauryan & Ancient Kashi",
+        "unesco_listed": false,
+        "category": "pilgrimage",
+        "entry_fee_usd": 6.0,
+        "summary": "Site of the Buddha's first sermon paired with ancient Varanasi, spiritual twin of Kathmandu's Pashupatinath."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bodh-gaya-mahabodhi",
+      "geometry": { "type": "Point", "coordinates": [84.9914, 24.6951] },
+      "properties": {
+        "name": "Bodh Gaya Mahabodhi Temple Complex",
+        "country": "India",
+        "region": "Bihar (India)",
+        "era": "3rd c. BCE - 6th c. CE",
+        "unesco_listed": true,
+        "category": "stupa_monastery",
+        "entry_fee_usd": 0.0,
+        "summary": "UNESCO World Heritage site of the Buddha's enlightenment completing the Lumbini circuit."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyirong-shigatse-tashilhunpo",
+      "geometry": { "type": "Point", "coordinates": [88.8710, 29.2660] },
+      "properties": {
+        "name": "Gyirong (Kerung) Pass & Shigatse Tashilhunpo",
+        "country": "Tibet",
+        "region": "Tibet-China",
+        "era": "7th-15th c. Trans-Himalayan Route",
+        "unesco_listed": false,
+        "category": "stupa_monastery",
+        "entry_fee_usd": 15.0,
+        "summary": "Historic Nepal-Tibet caravan gateway above Rasuwagadhi leading across the plateau to Tashilhunpo Monastery."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lhasa-potala-jokhang",
+      "geometry": { "type": "Point", "coordinates": [91.1172, 29.6555] },
+      "properties": {
+        "name": "Lhasa Potala Palace & Jokhang Temple",
+        "country": "Tibet",
+        "region": "Tibet-China",
+        "era": "7th c. Tubo Dynasty (637 CE)",
+        "unesco_listed": true,
+        "category": "stupa_monastery",
+        "entry_fee_usd": 30.0,
+        "summary": "UNESCO heart of Tibetan Buddhism — Jokhang was co-built by Nepali Newar craftsmen for Princess Bhrikuti."
+      }
+    }
+  ]
+}

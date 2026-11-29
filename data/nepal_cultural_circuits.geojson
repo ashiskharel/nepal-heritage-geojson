@@ -1,0 +1,93 @@
+{
+  "type": "FeatureCollection",
+  "name": "nepal_cultural_circuits",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "kathmandu-valley-living-heritage-homestay",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [85.3250, 27.6727],
+          [85.2775, 27.6788],
+          [85.3025, 27.6285],
+          [85.4280, 27.6710],
+          [85.4278, 27.7160],
+          [85.5150, 27.5847]
+        ]
+      },
+      "properties": {
+        "title": "Kathmandu Valley Living Heritage & Homestay Circuit",
+        "corridor": "nepal_valley",
+        "countries": ["Nepal"],
+        "duration_days": 5,
+        "stops": ["Patan", "Kirtipur", "Bungamati/Khokana", "Bhaktapur", "Changu Narayan/Sankhu", "Panauti"],
+        "permits": ["Patan Heritage Pass", "Bhaktapur Heritage Pass", "Changu Narayan Entry"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shah-unification-hilltop-bazaars",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [85.3250, 27.6727],
+          [85.1645, 27.9136],
+          [84.4066, 27.9390],
+          [83.7836, 28.8369]
+        ]
+      },
+      "properties": {
+        "title": "Historic Hilltop Palaces & Newar Bazaars Trail",
+        "corridor": "nepal_hills",
+        "countries": ["Nepal"],
+        "duration_days": 6,
+        "stops": ["Kathmandu/Patan", "Nuwakot Durbar", "Bandipur & Gorkha", "Kagbeni & Muktinath"],
+        "permits": ["Nuwakot Durbar Entry", "Local Heritage Conservation Pass"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "greater-buddhist-nepal-india-circuit",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [85.3250, 27.6727],
+          [83.2757, 27.4698],
+          [83.8906, 26.7405],
+          [83.0228, 25.3811],
+          [84.9914, 24.6951]
+        ]
+      },
+      "properties": {
+        "title": "Greater Buddhist & Spiritual Corridor: Kathmandu & Lumbini to Bodh Gaya",
+        "corridor": "nepal_india_buddhist",
+        "countries": ["Nepal", "India"],
+        "duration_days": 8,
+        "stops": ["Kathmandu", "Lumbini", "Kushinagar", "Sarnath & Varanasi", "Bodh Gaya"],
+        "permits": ["Nepal Tourist Visa", "India e-Visa", "Sunauli/Belahiya Overland Transit"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "transhimalayan-kathmandu-lhasa-circuit",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [85.4278, 27.7160],
+          [85.1645, 27.9136],
+          [88.8710, 29.2660],
+          [91.1172, 29.6555]
+        ]
+      },
+      "properties": {
+        "title": "Trans-Himalayan Trade & Princess Bhrikuti Route: Kathmandu to Lhasa",
+        "corridor": "nepal_tibet_transhimalayan",
+        "countries": ["Nepal", "Tibet"],
+        "duration_days": 9,
+        "stops": ["Sankhu/Changu Narayan", "Nuwakot", "Gyirong & Shigatse", "Lhasa Potala & Jokhang"],
+        "permits": ["Tibet Travel Permit (TTB)", "China Group Visa", "Rasuwagadhi/Gyirong Border Clearance"]
+      }
+    }
+  ]
+}

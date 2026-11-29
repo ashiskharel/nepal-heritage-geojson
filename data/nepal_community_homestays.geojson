@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "name": "nepal_community_homestays",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "panauti-community-homestay",
+      "geometry": { "type": "Point", "coordinates": [85.5155, 27.5852] },
+      "properties": {
+        "name": "Panauti Community Heritage Homestay",
+        "country": "Nepal",
+        "town": "Panauti",
+        "region": "Kavre / Valley Rim",
+        "cultural_perks": ["Newari family meals", "Indreshwar heritage alley walk", "Women-led collective"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kirtipur-courtyard-homestay",
+      "geometry": { "type": "Point", "coordinates": [85.2780, 27.6791] },
+      "properties": {
+        "name": "Kirtipur Courtyard Newari House",
+        "country": "Nepal",
+        "town": "Kirtipur",
+        "region": "Kathmandu Valley",
+        "cultural_perks": ["Valley sunrise rooftop", "Traditional samay baji", "Bagh Bhairab walk"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bungamati-woodcarver-homestay",
+      "geometry": { "type": "Point", "coordinates": [85.3028, 27.6289] },
+      "properties": {
+        "name": "Bungamati Woodcarver's Family Homestay",
+        "country": "Nepal",
+        "town": "Bungamati",
+        "region": "Kathmandu Valley",
+        "cultural_perks": ["Live woodcarving courtyard", "Khokana mustard-oil mill visit"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nuwakot-ridge-stone-stay",
+      "geometry": { "type": "Point", "coordinates": [85.1650, 27.9140] },
+      "properties": {
+        "name": "Nuwakot Ridge Stone Heritage Stay",
+        "country": "Nepal",
+        "town": "Nuwakot",
+        "region": "Bagmati / Nuwakot",
+        "cultural_perks": ["Sat-Talle Durbar walk", "Organic hill-farm dinner"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bandipur-old-bazaar-stay",
+      "geometry": { "type": "Point", "coordinates": [84.4070, 27.9394] },
+      "properties": {
+        "name": "Bandipur Old Bazaar Timber Homestay",
+        "country": "Nepal",
+        "town": "Bandipur",
+        "region": "Gandaki Hills",
+        "cultural_perks": ["Carved Newari balcony", "Annapurna sunrise view", "Magar cultural evening"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lumbini-tharu-village-stay",
+      "geometry": { "type": "Point", "coordinates": [83.2790, 27.4720] },
+      "properties": {
+        "name": "Lumbini Tharu & Terai Village Homestay",
+        "country": "Nepal",
+        "town": "Lumbini",
+        "region": "Lumbini Province",
+        "cultural_perks": ["Maya Devi bicycle loop", "Tharu earthen-courtyard dinner", "Wetland bird walk"]
+      }
+    }
+  ]
+}
